@@ -1,0 +1,58 @@
+## Qarmiq: A Stakeholder-Owned Pseudonymous Information Sharing and Scoring System 
+
+----
+### Abstract
+
+A pseudonymous communication platform combined with an incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and ranking of information.
+
+Qarmiq is a flexible communication platform, a system capable of generating many types of message, including text, voice, video, pictures and payments - in time any mode of communication that can be digitized. And, to the extent permitted by technology and law, securely transmitting that message to any person, group, service or address; on any platform; over any spectrum.
+
+More generally, Qarmiq is a proposal for new experiments in the valuation and use of information, to facilitate decision making both at the level of groups and the individual.
+
+Finally, Qarmiq is an incentive system. Qarmiq will reward pro-social in-network behaviors with equity or other non-cash consideration. We believe: (1) existing communication platforms derive the majority of their value from (i) user-generated content and (ii) network effects of those users, and (2) these users have not been properly compensated for their contributions. Qarmiq's incentive system will fairly reward all stakeholders - founders, funders, employees, users, and all other contributors to the growth and value of the Qarmiq network - for their contributions to the network. 
+
+
+### Introduction
+Digital ommunication has come to rely on a few major platforms and these platforms have underperformed for a number of reasons, including: (1) conflicts between user interests and owner interests and (2) lack of widespread adoption of standards for platform interoperability. 
+
+We propose an improvement to the misaligned interests of existing platforms by combining a secure universal communication platform with a novel incentive system that will reward participant contributions with an ownership stake proportional to their contribution.  Stakeholders (founders, funders, employees, content creators and all other participants) will, to the extent that can be measured, be rewarded for their contributions in rough proportion to the in-network value they create. 
+
+---
+misc notes:
+
+Existing communication platforms provide a partial solution but potential benefits are lost as a result of incentive system designs that yield conflicts of interest between owners and other network participants. To serve the interests of owners, existing platforms have tended to limit the degree of freedom that network participants have with respect to core features of the platform. In aggregate, these limitations result in meaningful negative impacts on personal freedom, information quality, platform welfare and global welfare. 
+
+
+
+### Stakeholder-Owned
+
+1. A Stakeholder is any member of Qarmiq
+2. Stakeholders include all founders, funders, employees, users, content creators, equity owners and any other network participants who have completed the membership signup process. 
+3. Qarmiq intends to incentivize pro-social behaviors by rewarding Stakeholders in rough proportion to their net aggregate contribution to the network. 
+4. With the general goal of moving towards an efficient system where Value Added ≈ Value Earned
+5. Qarmiq will initially use Regulation A+, [17 C.F.R. §230.251](https://www.law.cornell.edu/cfr/text/17/230.251), as a mechanism to provide equity rewards to users and other stakeholders.  
+
+### Pseudonymous
+
+1. Secure means: freedom-enhancing and privacy-protective to the greatest extent possible within the bounds of the law and technical feasibility. 
+2. A primary corollary of a secure architecture is support for strong privacy protections, including a full spectrum of identity options from strong anonymity and various degrees of pseudonymity to robust verification of real world identity
+3. more words...
+
+## Information Sharing System
+
+1. A flexible system capable of transmitting a message from a source to a destination. 
+
+![Shannon](https://github.com/christopher-camp/qarmiq/blob/master/Shannon%20-%20Communication%20System.png)
+
+2. 
+
+
+### Information Scoring System - A Universal Epistemic Engine
+
+1. An epistemic engine is a set of systems and methods capable of assigning value to bits information and sets of information. 
+2. Qarmiq allows for the transmission of messages, including messages about other messages. 
+3. Plainly, reviews, rankings, scores or other valuations may be assigned to any piece of information (or set of information). 
+4. Epistemic engines may arise organically or through purposive design.
+5. Some existing epistemic engines are more elegant, efficient, well-integrated and understood (we have an explicit awareness of their existence and purpose). 
+6. Some epistemic engines are unconscious, ad hoc, ugly machines - poorly integrated within an individual and within the larger world. 
+7. 
