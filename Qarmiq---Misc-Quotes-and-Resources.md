@@ -8,6 +8,11 @@
 - Lawyers
 1.  
 
+## Security
+
+## Pseudonymity
+
+* SFBW19 - The Pseudonymous Economy - Balaji Srinivasan [[https://youtu.be/Dur918GqDIw]]
 
 ## Quotes
 
