@@ -56,3 +56,22 @@ Existing communication platforms provide a partial solution but potential benefi
 5. Some existing epistemic engines are more elegant, efficient, well-integrated and understood (we have an explicit awareness of their existence and purpose). 
 6. Some epistemic engines are unconscious, ad hoc, ugly machines - poorly integrated within an individual and within the larger world. 
 7. 
+
+### Cartography of Ethics
+
+One goal of the project is to produce a series of maps of ethical spaces - hence, Cartography of Ethics - ethical maps of Buddhism, Judaism, Christianity, Hinduism, Islam, Shinto, etc…
+
+We aim to create two types of maps: (i) human-accessible visual maps in the tradition of geographic maps and (ii) machine-readable maps that will aid software-based systems, including autonomous and intelligent systems, to access and be informed by human-oriented ethical rules and requirements.  
+
+Our hope is that these maps may assist us - as individuals, as groups, as a species - in more effectively placing ourselves within various ethical landscapes and in helping us plot a course in life that allows us to more confidently align our daily choices with our ethical principles.
+
+The mapping process will require a systematic review and analysis of ethics in the context of long-standing religious and spiritual traditions. In it’s simplest formulation the mapping process will involve the following steps:
+
+Identify sources (foundation of primary sources and supporting secondary sources)
+
+Read/Analyze sources to create a list of commandments (and other ethically-oriented statements, anecdotes, etc..)
+Categorize each commandment (Food/Diet, Sex/Marriage, etc…)
+
+Map the data: This will require the invention of cartographic systems to turn raw information - lists and categories - into a meaningful visual experience. 
+
+Invite others to participate: We aim to be as transparent as possible in terms of the process, inviting others to access our sources and methods. We hope to learn and improve each element of the project by tapping into the knowledge and experience of others. Additionally, we recognize that meaning, especially in the context of religion and sacred experience, can be unavoidably personal. As a result there may be no final universal canonical map - it may be more likely that each person have their own map for Islam or Buddhism. One goal is to provide tools to aid people in creating their own maps.
