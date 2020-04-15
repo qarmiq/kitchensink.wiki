@@ -3,7 +3,7 @@
 ----
 ### Abstract
 
-A pseudonymous communication platform combined with a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and ranking of information.
+A pseudonymous communication platform combined with a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and valuation of information.
 
 Qarmiq is a flexible communication platform. A flexible system capable of generating many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
 
