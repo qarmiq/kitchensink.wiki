@@ -13,9 +13,9 @@ Finally, Qarmiq is an incentive system. Qarmiq will reward pro-social in-network
 
 
 ### Introduction
-Digital ommunication has come to rely on a few major platforms and these platforms have underperformed for a number of reasons, including: (1) conflicts between user interests and owner interests and (2) lack of widespread adoption of standards for platform interoperability. 
+Digital communication has come to rely on a few major platforms and these platforms have under performed for a number of reasons, including: (1) conflicts between user interests and owner interests and (2) lack of widespread adoption of standards for platform interoperability. 
 
-We propose an improvement to the misaligned interests of existing platforms by combining a secure universal communication platform with a novel incentive system that will reward participant contributions with an ownership stake proportional to their contribution.  Stakeholders (founders, funders, employees, content creators and all other participants) will, to the extent that can be measured, be rewarded for their contributions in rough proportion to the in-network value they create. 
+We propose an improvement to the misaligned interests of existing platforms by combining a secure universal communication platform with a novel incentive system that will reward participant contributions with an ownership stake proportional to their contribution. Stakeholders (founders, funders, employees, content creators and all other participants) will, to the extent that can be measured, be rewarded for their contributions in rough proportion to the in-network value they create. 
 
 ---
 misc notes:
@@ -26,7 +26,7 @@ Existing communication platforms provide a partial solution but potential benefi
 
 ### Stakeholder-Owned
 
-1. A Stakeholder is any member of Qarmiq
+1. A Stakeholder is any member of Qarmiq.
 2. Stakeholders include all founders, funders, employees, users, content creators, equity owners and any other network participants who have completed the membership signup process. 
 3. Qarmiq intends to incentivize pro-social behaviors by rewarding Stakeholders in rough proportion to their net aggregate contribution to the network. 
 4. With the general goal of moving towards an efficient system where Value Added ≈ Value Earned
@@ -49,7 +49,7 @@ Existing communication platforms provide a partial solution but potential benefi
 
 ### Information Scoring System - A Universal Epistemic Engine
 
-1. An epistemic engine is a set of systems and methods capable of assigning value to bits information and sets of information. 
+1. An epistemic engine is a set of systems and methods capable of assigning value to bits of information and sets of information. 
 2. Qarmiq allows for the transmission of messages, including messages about other messages. 
 3. Plainly, reviews, rankings, scores or other valuations may be assigned to any piece of information (or set of information). 
 4. Epistemic engines may arise organically or through purposive design.
