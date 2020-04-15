@@ -3,13 +3,15 @@
 ----
 ### Abstract
 
-A pseudonymous communication platform combined with an incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and ranking of information.
+A pseudonymous communication platform combined with a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and ranking of information.
 
-Qarmiq is a flexible communication platform, a system capable of generating many types of message, including text, voice, video, pictures and payments - in time any mode of communication that can be digitized. And, to the extent permitted by technology and law, securely transmitting that message to any person, group, service or address; on any platform; over any spectrum.
+Qarmiq is a flexible communication platform. A flexible system capable of generating many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
 
-More generally, Qarmiq is a proposal for new experiments in the valuation and use of information, to facilitate decision making both at the level of groups and the individual.
+Qarmiq is a proposal for new experiments in the valuation and use of information. From movie reviews to scientific peer review, Qarmiq will support a range of modes of valuation, review, ranking and scoring systems. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches. 
 
-Finally, Qarmiq is an incentive system. Qarmiq will reward pro-social in-network behaviors with equity or other non-cash consideration. We believe: (1) existing communication platforms derive the majority of their value from (i) user-generated content and (ii) network effects of those users, and (2) these users have not been properly compensated for their contributions. Qarmiq's incentive system will fairly reward all stakeholders - founders, funders, employees, users, and all other contributors to the growth and value of the Qarmiq network - for their contributions to the network. 
+This scoring system will be paired with strong anonymity, the full continuum of pseudonymity and real names. We anticipate that this novel combination will, over time, provide substantial improvements in the assessment of information and the general quality of information. 
+
+Finally, Qarmiq is an incentive system. Qarmiq will reward pro-social in-network behaviors with equity or other non-cash consideration. We believe: (1) existing communication platforms derive the majority of their value from (i) user-generated content and (ii) network effects of those users, and (2) these users have not been properly compensated for their contributions. Qarmiq's incentive system aims to reward all stakeholders - founders, funders, employees, users, and all other contributors to the growth and value of the Qarmiq network - for their contributions to the network. 
 
 
 ### Introduction
@@ -45,7 +47,7 @@ Existing communication platforms provide a partial solution but potential benefi
 
 ![Shannon](https://github.com/christopher-camp/qarmiq/blob/master/Shannon%20-%20Communication%20System.png)
 
-2. 
+2. It should be noted that cross-platform communication is primarily limited by restrictive terms of service, not technological limitations. 
 
 
 ### Information Scoring System - A Universal Epistemic Engine
@@ -59,21 +61,34 @@ Existing communication platforms provide a partial solution but potential benefi
 7. Information valuations / ratings / reputation / reviews
 
 
-### Cartography of Ethics
+### Ethical Cartography - Seeding the Epistemic Engine
 
-One goal of the project is to produce a series of maps of ethical spaces - hence, Cartography of Ethics - ethical maps of Buddhism, Judaism, Christianity, Hinduism, Islam, Shinto, etc…
+One goal of the project is to produce a series of maps of ethical spaces. The mapping process will require a systematic review and formal analysis of ethics in the context of long-standing religious and spiritual traditions. 
 
 We aim to create two types of maps: (i) human-accessible visual maps in the tradition of geographic maps and (ii) machine-readable maps that will aid software-based systems, including autonomous and intelligent systems, to access and be informed by human-oriented ethical rules and requirements.  
 
-Our hope is that these maps may assist us - as individuals, as groups, as a species - in more effectively placing ourselves within various ethical landscapes and in helping us plot a course in life that allows us to more confidently align our daily choices with our ethical principles.
+Our hope is that these maps may assist us - as individuals, as groups, as a species - in more effectively placing ourselves within various ethical landscapes and defining our own ethical landscape. In turn, helping us plot a course in life that allows us to more confidently align our choices with our ethical principles.
 
-The mapping process will require a systematic review and analysis of ethics in the context of long-standing religious and spiritual traditions. In it’s simplest formulation the mapping process will involve the following steps:
+In it’s simplest formulation the mapping process will involve the following steps:
 
-Identify sources (foundation of primary sources and supporting secondary sources)
+1. Identify sources (foundation of primary sources and supporting secondary sources)
 
-Read/Analyze sources to create a list of commandments (and other ethically-oriented statements, anecdotes, etc..)
-Categorize each commandment (Food/Diet, Sex/Marriage, etc…)
+2. Read/Analyze sources to create a list of commandments (and other ethically-oriented statements, anecdotes, etc..)
 
-Map the data: This will require the invention of cartographic systems to turn raw information - lists and categories - into a meaningful visual experience. 
+3. Categorize each commandment (Food/Diet, Sex/Marriage, etc…)
 
-Invite others to participate: We aim to be as transparent as possible in terms of the process, inviting others to access our sources and methods. We hope to learn and improve each element of the project by tapping into the knowledge and experience of others. Additionally, we recognize that meaning, especially in the context of religion and sacred experience, can be unavoidably personal. As a result there may be no final universal canonical map - it may be more likely that each person have their own map for Islam or Buddhism. One goal is to provide tools to aid people in creating their own maps.
+4. Map the data: This will require the invention of cartographic systems to turn raw information - lists and categories - into a meaningful visual experience. 
+
+5. Invite others to participate: We aim to be as transparent as possible in terms of the process, inviting others to access our sources and methods. We hope to learn and improve each element of the project by tapping into the knowledge and experience of others. Additionally, we recognize that meaning, especially in the context of religion and sacred experience, can be unavoidably personal. As a result there may be no final universal canonical map - it may be more likely that each person have their own map for Islam or Buddhism. One goal is to provide tools to aid people in creating their own maps.
+
+### A Foundation in Fundamental Rights
+
+The most effective way to embed a commitment to fundamental rights and principles into human institutions is an unsolved and long-standing problem. Qarmiq is committed to continuing this ongoing experiment in binding institutions, through time, to a specific principled path. 
+
+Qarmiq is committed to the following fundamental rights:
+1. Everyone has the right to life, liberty and security of person
+2. Everyone has the right to personal digital sovereignty
+3. Everyone has the right to freedom of thought, the full spectrum of cognitive liberty, from freedom of conscience to freedom of religion; this right includes freedom to change his religion or belief, and freedom to share our beliefs or to keep our thought private.  
+4. Other important stuff
+
+Qarmiq will embed this commitment in (i) systems of governance, (ii) founding documents, (iii) code, (iv) resource use and (v) system incentives. 
