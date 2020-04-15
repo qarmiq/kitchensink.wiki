@@ -13,9 +13,9 @@ Finally, Qarmiq is an incentive system. Qarmiq will reward pro-social in-network
 
 
 ### Introduction
-Digital communication has come to rely on a few major platforms and these platforms have under performed for a number of reasons, including: (1) conflicts between user interests and owner interests and (2) lack of widespread adoption of standards for platform interoperability. 
+Digital ommunication has come to rely on a few major platforms and these platforms have underperformed for a number of reasons, including: (1) conflicts between user interests and owner interests and (2) lack of widespread adoption of standards for platform interoperability. 
 
-We propose an improvement to the misaligned interests of existing platforms by combining a secure universal communication platform with a novel incentive system that will reward participant contributions with an ownership stake proportional to their contribution. Stakeholders (founders, funders, employees, content creators and all other participants) will, to the extent that can be measured, be rewarded for their contributions in rough proportion to the in-network value they create. 
+We propose an improvement to the misaligned interests of existing platforms by combining a secure universal communication platform with a novel incentive system that will reward participant contributions with an ownership stake proportional to their contribution.  Stakeholders (founders, funders, employees, content creators and all other participants) will, to the extent that can be measured, be rewarded for their contributions in rough proportion to the in-network value they create. 
 
 ---
 misc notes:
@@ -26,7 +26,7 @@ Existing communication platforms provide a partial solution but potential benefi
 
 ### Stakeholder-Owned
 
-1. A Stakeholder is any member of Qarmiq.
+1. A Stakeholder is any member of Qarmiq
 2. Stakeholders include all founders, funders, employees, users, content creators, equity owners and any other network participants who have completed the membership signup process. 
 3. Qarmiq intends to incentivize pro-social behaviors by rewarding Stakeholders in rough proportion to their net aggregate contribution to the network. 
 4. With the general goal of moving towards an efficient system where Value Added ≈ Value Earned
@@ -36,7 +36,8 @@ Existing communication platforms provide a partial solution but potential benefi
 
 1. Secure means: freedom-enhancing and privacy-protective to the greatest extent possible within the bounds of the law and technical feasibility. 
 2. A primary corollary of a secure architecture is support for strong privacy protections, including a full spectrum of identity options from strong anonymity and various degrees of pseudonymity to robust verification of real world identity
-3. more words...
+3. Zero-knowledge attestation, differential privacy + accessible, easy to use approaches to formally measuring degrees of anonymity/pseudonymity.  
+4. more words...
 
 ## Information Sharing System
 
@@ -49,29 +50,10 @@ Existing communication platforms provide a partial solution but potential benefi
 
 ### Information Scoring System - A Universal Epistemic Engine
 
-1. An epistemic engine is a set of systems and methods capable of assigning value to bits of information and sets of information. 
+1. An epistemic engine is a set of systems and methods capable of assigning value to bits information and sets of information. 
 2. Qarmiq allows for the transmission of messages, including messages about other messages. 
 3. Plainly, reviews, rankings, scores or other valuations may be assigned to any piece of information (or set of information). 
 4. Epistemic engines may arise organically or through purposive design.
 5. Some existing epistemic engines are more elegant, efficient, well-integrated and understood (we have an explicit awareness of their existence and purpose). 
 6. Some epistemic engines are unconscious, ad hoc, ugly machines - poorly integrated within an individual and within the larger world. 
-7. 
-
-### Cartography of Ethics
-
-One goal of the project is to produce a series of maps of ethical spaces - hence, Cartography of Ethics - ethical maps of Buddhism, Judaism, Christianity, Hinduism, Islam, Shinto, etc…
-
-We aim to create two types of maps: (i) human-accessible visual maps in the tradition of geographic maps and (ii) machine-readable maps that will aid software-based systems, including autonomous and intelligent systems, to access and be informed by human-oriented ethical rules and requirements.  
-
-Our hope is that these maps may assist us - as individuals, as groups, as a species - in more effectively placing ourselves within various ethical landscapes and in helping us plot a course in life that allows us to more confidently align our daily choices with our ethical principles.
-
-The mapping process will require a systematic review and analysis of ethics in the context of long-standing religious and spiritual traditions. In it’s simplest formulation the mapping process will involve the following steps:
-
-Identify sources (foundation of primary sources and supporting secondary sources)
-
-Read/Analyze sources to create a list of commandments (and other ethically-oriented statements, anecdotes, etc..)
-Categorize each commandment (Food/Diet, Sex/Marriage, etc…)
-
-Map the data: This will require the invention of cartographic systems to turn raw information - lists and categories - into a meaningful visual experience. 
-
-Invite others to participate: We aim to be as transparent as possible in terms of the process, inviting others to access our sources and methods. We hope to learn and improve each element of the project by tapping into the knowledge and experience of others. Additionally, we recognize that meaning, especially in the context of religion and sacred experience, can be unavoidably personal. As a result there may be no final universal canonical map - it may be more likely that each person have their own map for Islam or Buddhism. One goal is to provide tools to aid people in creating their own maps.
+7. Information valuations / ratings / reputation / reviews
