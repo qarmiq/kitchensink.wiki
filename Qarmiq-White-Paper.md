@@ -5,7 +5,7 @@
 
 A pseudonymous communication platform combined with a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and valuation of information.
 
-Qarmiq is a flexible communication platform. A flexible system capable of generating many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
+Qarmiq is a flexible communication platform, a system capable of generating many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
 
 Qarmiq is a proposal for new experiments in the valuation and use of information. From movie reviews to scientific peer review, Qarmiq will support a range of modes of valuation, review, ranking and scoring systems. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches. 
 
