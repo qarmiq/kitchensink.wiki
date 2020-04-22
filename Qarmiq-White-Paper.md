@@ -3,11 +3,21 @@
 ----
 ### Abstract
 
-A pseudonymous communication platform combined with a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and valuation of information.
+A pseudonymous communication platform combined with an analytical layer and a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and valuation of information.
 
-Qarmiq is a flexible communication platform, a system capable of generating many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
+Qarmiq is a proposal for new experiments in the valuation of information. 
 
-Qarmiq is a proposal for new experiments in the valuation and use of information. From movie reviews to scientific peer review, Qarmiq will support a range of modes of valuation, review, ranking and scoring systems. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches. 
+Five core elements are required: 
+(1) A communication platform, 
+(2) Strong pseudonymity, 
+(3) An incentive system (to reward stakeholders for their contributions and promote adoption/use),
+(4) An analytical layer,
+(5) A system of governance (to ensure faithfulness to founding principles)
+
+--A Communication Platform--
+Qarmiq is a flexible communication platform, at core a system capable of transmitting and receiving data. In practice a single system capable sharing many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
+
+Qarmiq will support a range analytical tools to build valuation, review, ranking and scoring systems. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches.
 
 This scoring system will be paired with strong anonymity, the full continuum of pseudonymity and real names. We anticipate that this novel combination will, over time, provide substantial improvements in the assessment of information and the general quality of information. 
 
