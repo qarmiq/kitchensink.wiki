@@ -7,25 +7,40 @@ A pseudonymous communication platform combined with an analytical layer and a no
 
 Qarmiq consists of five core elements: 
 1. A communication platform, 
-2. Strong pseudonymity, 
-3. An incentive system (to reward stakeholders for their contributions and promote adoption/use),
-4. An analytical layer,
-5. A system of governance (to ensure faithfulness to founding principles)
+2. An analytical layer,
+3. Strong pseudonymity, 
+4. An incentive system,
+5. A system of governance
+
 
 --A Communication Platform--
-Qarmiq is a flexible communication platform, at core a system capable of transmitting and receiving data. In practice a single system capable sharing many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
 
-Qarmiq will support a range analytical tools to build valuation, review, ranking and scoring systems. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches.
+Qarmiq is a communication platform, a system capable of transmitting, receiving and resolving messages. A single system to facilitate many modes of communication (text, voice, video, pictures and payments) over many services and spectrums. Qarmiq, to the extent permitted by technology and law, intends to support the transmission of any type of message to any person, group, service or address; on any platform; over any spectrum. 
 
-This scoring system will be paired with strong anonymity, the full continuum of pseudonymity and real names. We anticipate that this novel combination will, over time, provide substantial improvements in the assessment of information and the general quality of information. 
+--Analytical Layer--
 
-Finally, Qarmiq is an incentive system. Qarmiq will reward pro-social in-network behaviors with equity or other non-cash consideration. We believe: (1) existing communication platforms derive the majority of their value from (i) user-generated content and (ii) network effects of those users, and (2) these users have not been properly compensated for their contributions. Qarmiq's incentive system aims to reward all stakeholders - founders, funders, employees, users, and all other contributors to the growth and value of the Qarmiq network - for their contributions to the network. 
+Qarmiq is a proposal for new experiments in the valuation of information. Qarmiq will tools to facilitate the examination, comparison, review, ranking and scoring of any arbitrary data element or data set. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches.
+
+--Strong Pseudonymity--
+
+We believe that personal digital sovereignty is a fundamental right. This right, to control our personal information and our digital personas, requires support for the entire spectrum of identity management from strong anonymity and the full continuum of pseudonymity to real names. 
+
+--Incentive System--
+
+Qarmiq is an incentive system. Qarmiq will reward pro-social in-network behaviors with equity or other non-cash consideration. We believe: (1) existing communication platforms derive the majority of their value from (i) user-generated content and (ii) network effects of those users, and (2) these users have not been properly compensated for their contributions. Qarmiq's incentive system aims to reward all stakeholders - founders, funders, employees, users, and all other contributors to the growth and value of the Qarmiq network - for their contributions to the network. 
+
+ for transforming data into information to reward stakeholders for their contributions, to promote adoption/use, and to support ongoing operational costs (to ensure faithfulness to founding principles)
+
+--Systems of Governance--
+
 
 
 ### Introduction
 Digital communication has come to rely on a few major platforms and these platforms have under performed for a number of reasons, including: (1) conflicts between user interests and owner interests and (2) lack of widespread adoption of standards for platform interoperability. 
 
 We propose an improvement to the misaligned interests of existing platforms by combining a secure universal communication platform with a novel incentive system that will reward participant contributions with an ownership stake proportional to their contribution. Stakeholders (founders, funders, employees, content creators and all other participants) will, to the extent that can be measured, be rewarded for their contributions in rough proportion to the in-network value they create. 
+
+This scoring system will be paired with anonymity. We anticipate that this novel combination will, over time, provide substantial improvements in the assessment of information and the general quality of information. 
 
 ---
 misc notes:
@@ -102,4 +117,4 @@ Qarmiq is committed to the following fundamental rights:
 Qarmiq will embed this commitment in (i) systems of governance, (ii) founding documents, (iii) code, (iv) resource use and (v) system incentives. 
 
 Misc Notes: 
-- Qarmiq is a proposal for new experiments in the valuation of information. 
+- 
