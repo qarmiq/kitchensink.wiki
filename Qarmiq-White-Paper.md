@@ -7,9 +7,13 @@ A pseudonymous communication platform combined with an analytical layer and a no
 
 Qarmiq consists of five core elements: 
 (1) A communication platform, 
+
 (2) Strong pseudonymity, 
+
 (3) An incentive system (to reward stakeholders for their contributions and promote adoption/use),
+
 (4) An analytical layer,
+
 (5) A system of governance (to ensure faithfulness to founding principles)
 
 --A Communication Platform--
