@@ -6,15 +6,11 @@
 A pseudonymous communication platform combined with an analytical layer and a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and valuation of information.
 
 Qarmiq consists of five core elements: 
-(1) A communication platform, 
-
-(2) Strong pseudonymity, 
-
-(3) An incentive system (to reward stakeholders for their contributions and promote adoption/use),
-
-(4) An analytical layer,
-
-(5) A system of governance (to ensure faithfulness to founding principles)
+1. A communication platform, 
+2. Strong pseudonymity, 
+3. An incentive system (to reward stakeholders for their contributions and promote adoption/use),
+4. An analytical layer,
+5. A system of governance (to ensure faithfulness to founding principles)
 
 --A Communication Platform--
 Qarmiq is a flexible communication platform, at core a system capable of transmitting and receiving data. In practice a single system capable sharing many types of messages, including text, voice, video, pictures and payments. Qarmiq, to the extent permitted by technology and law, will support the transmission of messages to any person, any group, any service or address; on any platform; over any spectrum. 
