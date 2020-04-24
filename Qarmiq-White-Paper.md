@@ -5,9 +5,7 @@
 
 A pseudonymous communication platform combined with an analytical layer and a novel incentive system; we believe that this combination may allow for meaningful improvements in the discovery, sharing and valuation of information.
 
-Qarmiq is a proposal for new experiments in the valuation of information. 
-
-Five core elements are required: 
+Qarmiq consists of five core elements: 
 (1) A communication platform, 
 (2) Strong pseudonymity, 
 (3) An incentive system (to reward stakeholders for their contributions and promote adoption/use),
@@ -102,3 +100,6 @@ Qarmiq is committed to the following fundamental rights:
 4. Other important stuff
 
 Qarmiq will embed this commitment in (i) systems of governance, (ii) founding documents, (iii) code, (iv) resource use and (v) system incentives. 
+
+Misc Notes: 
+- Qarmiq is a proposal for new experiments in the valuation of information. 
