@@ -33,6 +33,13 @@ Qarmiq is an incentive system. Qarmiq will reward pro-social in-network behavior
 
 --Systems of Governance--
 
+Systems of institutional control are an essential element in coordinating the actions of agents across an organization and through time. Separate systems for control and incentives. 
+
+There is the process of defining institutional goals. And then there is the process of adhering to those goals. The most effective way to embed perfect adherence into human institutions is an unsolved and long-standing problem. 
+
+Qarmiq is committed to (i) achieving specific performance and design goals and to (ii) adhering to certain fundamental rights and principles. 
+ 
+Qarmiq is committed to continuing this ongoing experiment in binding institutions, through time, to a specific principled path.  Specific institutional design TBD...
 
 
 ### Introduction
@@ -46,23 +53,6 @@ This scoring system will be paired with anonymity. We anticipate that this novel
 misc notes:
 
 Existing communication platforms provide a partial solution but potential benefits are lost as a result of incentive system designs that yield conflicts of interest between owners and other network participants. To serve the interests of owners, existing platforms have tended to limit the degree of freedom that network participants have with respect to core features of the platform. In aggregate, these limitations result in meaningful negative impacts on personal freedom, information quality, platform welfare and global welfare. 
-
-
-
-### Stakeholder-Owned
-
-1. A Stakeholder is any member of Qarmiq.
-2. Stakeholders include all founders, funders, employees, users, content creators, equity owners and any other network participants who have completed the membership signup process. 
-3. Qarmiq intends to incentivize pro-social behaviors by rewarding Stakeholders in rough proportion to their net aggregate contribution to the network. 
-4. With the general goal of moving towards an efficient system where Value Added ≈ Value Earned
-5. Qarmiq will initially use Regulation A+, [17 C.F.R. §230.251](https://www.law.cornell.edu/cfr/text/17/230.251), as a mechanism to provide equity rewards to users and other stakeholders.  
-
-### Pseudonymous
-
-1. Secure means: freedom-enhancing and privacy-protective to the greatest extent possible within the bounds of the law and technical feasibility. 
-2. A primary corollary of a secure architecture is support for strong privacy protections, including a full spectrum of identity options from strong anonymity and various degrees of pseudonymity to robust verification of real world identity
-3. Zero-knowledge attestation, differential privacy + accessible, easy to use approaches to formally measuring degrees of anonymity/pseudonymity.  
-4. more words...
 
 ## Information Sharing System
 
@@ -82,6 +72,39 @@ Existing communication platforms provide a partial solution but potential benefi
 5. Some existing epistemic engines are more elegant, efficient, well-integrated and understood (we have an explicit awareness of their existence and purpose). 
 6. Some epistemic engines are unconscious, ad hoc, ugly machines - poorly integrated within an individual and within the larger world. 
 7. Information valuations / ratings / reputation / reviews
+
+### Pseudonymous
+
+1. Secure means: freedom-enhancing and privacy-protective to the greatest extent possible within the bounds of the law and technical feasibility. 
+2. A primary corollary of a secure architecture is support for strong privacy protections, including a full spectrum of identity options from strong anonymity and various degrees of pseudonymity to robust verification of real world identity
+3. Zero-knowledge attestation, differential privacy + accessible, easy to use approaches to formally measuring degrees of anonymity/pseudonymity.  
+4. more words...
+
+### Incentive System
+
+1. How do we incentivize behaviors that encourage the positive development of Qarmiq?
+2. There is only so much equity to go around
+3. We will recycle it. By imposing ROI caps. 
+4. How should the caps be determined? Where do we start to see diminishing marginal returns on incentivization? How much does this vary by user? Concerns re basic fairness principles - different returns for different people could create... issues.
+5. Non-financial incentives - what are they and how to maximize? Voting+wikipedia of examples where participation is strong, but potentially non-rational
+6. What stage is most critical in achieving scale? And how to allocate rewards given this info?
+7. Gaming out the incentive system design space - to what extent can we test via game theoretic approaches, machine learning, etc... 
+8. Appealing to the preferences and culture of the day: People want to make money! Perhaps there will be a time, when there's universal income or some Star Trek-like post-scarcity economy, but in the interim we must admit that $$$ is a core driver and do our best to use that to our advantage. 
+ 
+
+
+
+### Stakeholder-Owned
+
+1. A Stakeholder is any member of Qarmiq.
+2. Stakeholders include all founders, funders, employees, users, content creators, equity owners and any other network participants who have completed the membership signup process. 
+3. Qarmiq intends to incentivize pro-social behaviors by rewarding Stakeholders in rough proportion to their net aggregate contribution to the network. 
+4. With the general goal of moving towards an efficient system where Value Added ≈ Value Earned
+5. Qarmiq will initially use Regulation A+, [17 C.F.R. §230.251](https://www.law.cornell.edu/cfr/text/17/230.251), as a mechanism to provide equity rewards to users and other stakeholders.  
+
+
+
+
 
 
 ### Ethical Cartography - Seeding the Epistemic Engine
@@ -104,7 +127,7 @@ In it’s simplest formulation the mapping process will involve the following st
 
 5. Invite others to participate: We aim to be as transparent as possible in terms of the process, inviting others to access our sources and methods. We hope to learn and improve each element of the project by tapping into the knowledge and experience of others. Additionally, we recognize that meaning, especially in the context of religion and sacred experience, can be unavoidably personal. As a result there may be no final universal canonical map - it may be more likely that each person have their own map for Islam or Buddhism. One goal is to provide tools to aid people in creating their own maps.
 
-### A Foundation in Fundamental Rights
+### Governance: A Foundation in Fundamental Rights
 
 The most effective way to embed a commitment to fundamental rights and principles into human institutions is an unsolved and long-standing problem. Qarmiq is committed to continuing this ongoing experiment in binding institutions, through time, to a specific principled path. 
 
@@ -117,4 +140,7 @@ Qarmiq is committed to the following fundamental rights:
 Qarmiq will embed this commitment in (i) systems of governance, (ii) founding documents, (iii) code, (iv) resource use and (v) system incentives. 
 
 Misc Notes: 
-- 
+- Coase's Ballot. The importance of coordinated action. 
+- Queen. We Will Rock You. Engineering a song to facilitate crowd participation. The power (and danger) of coordinated action. Thinking about the whole world acting together, as one, what could be accomplished. 
+- Existential risk. Qarmiq as a machine to defuse existential risks and maximize existential rewards. 
+- Ethics: as a primary element missing from much of tech. Science/Tech - some history of being morally agnostic?
