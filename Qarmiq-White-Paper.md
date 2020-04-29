@@ -19,27 +19,21 @@ Qarmiq is a communication platform, a system capable of transmitting, receiving 
 
 --Analytical Layer--
 
-Qarmiq is a proposal for new experiments in the valuation of information. Qarmiq will tools to facilitate the examination, comparison, review, ranking and scoring of any arbitrary data element or data set. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches.
+Qarmiq is a proposal for new experiments in the valuation of information. Qarmiq will facilitate the examination, comparison, review, ranking and scoring of any arbitrary data element or data set. Qarmiq will not offer a single, canonical information valuation algorithm, instead we will enable the fine-grained customization - personalized, use-specific approaches. An analytical engine tailored to your preferences and needs. 
 
 --Strong Pseudonymity--
 
-We believe that personal digital sovereignty is a fundamental right. This right, to control our personal information and our digital personas, requires support for the entire spectrum of identity management from strong anonymity and the full continuum of pseudonymity to real names. 
+We believe that personal digital sovereignty is a fundamental right. This right, to control our personal information and our digital personas, requires support for the entire spectrum of identity management from strong anonymity and the full continuum of pseudonymity to real names. In addition to a rights-based commitment to pseudonymity, we also believe that strong pseudonymity is a highly desirable property in the context of a the analysis and information valuation.  
 
 --Incentive System--
 
 Qarmiq is an incentive system. Qarmiq will reward pro-social in-network behaviors with equity or other non-cash consideration. We believe: (1) existing communication platforms derive the majority of their value from (i) user-generated content and (ii) network effects of those users, and (2) these users have not been properly compensated for their contributions. Qarmiq's incentive system aims to reward all stakeholders - founders, funders, employees, users, and all other contributors to the growth and value of the Qarmiq network - for their contributions to the network. 
 
- for transforming data into information to reward stakeholders for their contributions, to promote adoption/use, and to support ongoing operational costs (to ensure faithfulness to founding principles)
-
 --Systems of Governance--
 
-Systems of institutional control are an essential element in coordinating the actions of agents across an organization and through time. Separate systems for control and incentives. 
+Systems of institutional control are an essential element in coordinating the actions of agents across an organization and through time. Qarmiq is committed to (i) achieving specific performance and design goals and to (ii) adhering to certain fundamental rights and principles. 
 
-There is the process of defining institutional goals. And then there is the process of adhering to those goals. The most effective way to embed perfect adherence into human institutions is an unsolved and long-standing problem. 
-
-Qarmiq is committed to (i) achieving specific performance and design goals and to (ii) adhering to certain fundamental rights and principles. 
- 
-Qarmiq is committed to continuing this ongoing experiment in binding institutions, through time, to a specific principled path.  Specific institutional design TBD...
+The most effective way to embed perfect adherence into human institutions is an unsolved and long-standing problem. Qarmiq is committed to continuing this ongoing experiment in binding institutions, through time, to a specific principled path.  Specific institutional design TBD...
 
 
 ### Introduction
@@ -53,6 +47,10 @@ This scoring system will be paired with anonymity. We anticipate that this novel
 misc notes:
 
 Existing communication platforms provide a partial solution but potential benefits are lost as a result of incentive system designs that yield conflicts of interest between owners and other network participants. To serve the interests of owners, existing platforms have tended to limit the degree of freedom that network participants have with respect to core features of the platform. In aggregate, these limitations result in meaningful negative impacts on personal freedom, information quality, platform welfare and global welfare. 
+
+ for transforming data into information to reward stakeholders for their contributions, to promote adoption/use, and to support ongoing operational costs (to ensure faithfulness to founding principles)
+
+Gov: Qarmiq anticipates separate systems for control and incentives. // Governance is, at core, a two step process: (1) The process of defining institutional architectures and goals and (2) the process of adhering to those goals and the spirit of the architecture.  
 
 ## Information Sharing System
 
